@@ -1,0 +1,2 @@
+# OV7670_MNIST_Basys3_Zybo7020_Project
+OV7670_MNIST_Basys3_Zybo7020_Project
